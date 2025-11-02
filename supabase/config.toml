@@ -1,0 +1,11 @@
+project_id = "zoyqwshkispbqruuvhvw"
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:54321"
+
+[functions.chat-deepseek]
+verify_jwt = true
+
+[functions.mock-interview-ai]
+verify_jwt = true
